@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "@zondax/ledger-js": "^2.1.0",
-    "axios": "^1.18.1",
+    "axios": "^1.20.0",
     "buffer": "^6.0.3"
   },
   "devDependencies": {
