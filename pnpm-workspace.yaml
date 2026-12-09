@@ -1,3 +1,12 @@
+# Patched versions of packages that upstream still asks for in a release with a
+# known advisory. They only apply to installs in this repo, not to projects
+# that depend on this package.
+overrides:
+  # jest 30 asks for glob 13, and test-exclude (under jest) for glob 10
+  'glob@>=9.0.0 <14.0.6': ^14.0.6
+  # glob 10 and 13, test-exclude and eslint-plugin-tsdoc's typescript-estree ask for minimatch 9 or 10
+  'minimatch@>=9.0.0 <11.0.8': ^11.0.8
+
 allowBuilds:
   # Comes in with jest 30.5 (jest-haste-map). It installs a prebuilt binary, so its build script is not run.
   '@parcel/watcher': false
