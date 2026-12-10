@@ -63,7 +63,7 @@
     "jest-serial-runner": "^1.2.2",
     "prettier": "^3.9.6",
     "sort-package-json": "^4.0.0",
-    "ts-jest": "29.4.12",
+    "ts-jest": "29.4.15",
     "typescript": "5.9.3"
   },
   "publishConfig": {
